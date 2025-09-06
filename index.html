@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Figma UI Design Project with APIs - Welcome</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="bg-gray-50 text-gray-900">
+
+    <header class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-2xl font-bold gradient-text">H.G.A</a>
+
+            <nav class="hidden md:flex space-x-6 items-center">
+                <a href="#" class="text-gray-600 hover:text-indigo-600 transition duration-300">Home</a>
+                <a href="#features" class="text-gray-600 hover:text-indigo-600 transition duration-300">Features</a>
+                <a href="#about" class="text-gray-600 hover:text-indigo-600 transition duration-300">About</a>
+                <a href="#contact" class="text-gray-600 hover:text-indigo-600 transition duration-300">Contact</a>
+                <a href="./Html/auth.html"
+                    class="px-4 py-2 rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300">Login</a>
+                <a href="./Html/auth.html"
+                    class="px-4 py-2 rounded-lg text-indigo-600 border border-indigo-600 hover:bg-indigo-50 transition duration-300">Sign
+                    Up</a>
+            </nav>
+
+            <button id="mobile-menu-button" class="md:hidden text-gray-600 hover:text-gray-900">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                    stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-4 pb-4 shadow-inner">
+            <nav class="flex flex-col space-y-2">
+                <a href="#" class="text-gray-600 hover:bg-gray-100 p-2 rounded transition duration-300">Home</a>
+                <a href="#features"
+                    class="text-gray-600 hover:bg-gray-100 p-2 rounded transition duration-300">Features</a>
+                <a href="#about" class="text-gray-600 hover:bg-gray-100 p-2 rounded transition duration-300">About</a>
+                <a href="#contact"
+                    class="text-gray-600 hover:bg-gray-100 p-2 rounded transition duration-300">Contact</a>
+                <a href="./Html/auth.html"
+                    class="w-full text-center px-4 py-2 rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300">Login</a>
+                <a href="./Html/auth.html"
+                    class="w-full text-center px-4 py-2 rounded-lg text-indigo-600 border border-indigo-600 hover:bg-indigo-50 transition duration-300">Sign
+                    Up</a>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="py-20 lg:py-32 bg-white">
+            <div class="container mx-auto px-4 lg:flex items-center justify-between gap-12">
+                <div class="lg:w-1/2 text-center lg:text-left mb-10 lg:mb-0">
+                    <h1 class="text-3xl text-justify font-extrabold leading-tight mb-4">
+                        Transform your future with expert-led, job-ready tech skills virtually with <span
+                            class="gradient-text">His Grace Academy</span>
+                    </h1>
+                    <p class="text-lg text-gray-600 mb-8 text-justify">
+                        Gain the skills you need to advance your career through our online courses. Our classes are
+                        designed
+                        by experts to teach you practical, job-ready tech skills that will help you succeed in your
+                        future
+                        endeavors, no matter your current experience level.
+                    </p>
+                    <a href="./Html/auth.html"
+                        class="inline-block px-8 py-4 rounded-lg text-white bg-indigo-600 hover:bg-indigo-700 transition duration-300 text-lg font-medium shadow-lg">Get
+                        Started</a>
+                </div>
+                <div class="lg:w-1/2">
+                    <div
+                        class="bg-gray-200 rounded-2xl h-64 md:h-80 lg:h-96 flex items-center justify-center text-gray-500 font-medium">
+                        <img src="./Resources/headline--img.jpg" alt="" class="rounded-lg shadow-lg">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="features" class="py-20 bg-gray-100">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-12">Key Features</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                        <div
+                            class="w-12 h-12 bg-indigo-100 text-indigo-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Flexible Learning</h3>
+                        <p class="text-gray-600">Learn at your own pace, anytime, anywhere. Our platform is designed to
+                            fit your schedule.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                        <div
+                            class="w-12 h-12 bg-green-100 text-green-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.955a11.955 11.955 0 01-8.618 3.029m-2.344 1.258A9.98 9.98 0 003 12a9.98 9.98 0 001.038 4.965m16.924-4.965A9.98 9.98 0 0021 12a9.98 9.98 0 00-1.038-4.965m-2.344-1.258A11.955 11.955 0 0112 2.955z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Expert Instructors</h3>
+                        <p class="text-gray-600">Our courses are taught by industry experts with years of experience and
+                            passion for teaching.</p>
+                    </div>
+                    <div class="bg-white p-8 rounded-lg shadow-md hover:shadow-xl transition duration-300">
+                        <div
+                            class="w-12 h-12 bg-yellow-100 text-yellow-600 rounded-full flex items-center justify-center mx-auto mb-4">
+                            <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24"
+                                stroke="currentColor">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M13 10V3L4 14h7v7l9-11h-7z" />
+                            </svg>
+                        </div>
+                        <h3 class="text-xl font-semibold mb-2">Interactive Content</h3>
+                        <p class="text-gray-600">Engage with quizzes, projects, and assignments to solidify your
+                            knowledge and skills.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="about" class="py-20 bg-white">
+            <div class="container mx-auto px-4 text-center">
+                <h2 class="text-3xl font-bold mb-4">About Our Platform</h2>
+                <p class="text-lg text-gray-600 max-w-3xl mx-auto">
+                    We are dedicated to make tech learning simple, flexible, and
+                    impactful. From beginners to
+                    professionals, everyone is welcome to explore our ever-growing course library, guided by expert
+                    tutors. With seamless access across devices and progress tracking at every step, you’ll gain
+                    real-world skills at your pace—anytime, anywhere. Your journey to tech excellence starts here.
+                </p>
+            </div>
+        </section>
+    </main>
+
+    <footer id="contact" class="bg-gray-800 text-gray-300 py-12">
+        <div class="container mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 text-center md:text-left">
+            <div>
+                <a href="#" class="text-2xl font-bold text-white mb-2 block">His Grace Academy</a>
+                <p class="text-sm">Empowering your future through tech education.</p>
+            </div>
+
+            <div class="md:text-center">
+                <h4 class="font-semibold text-white mb-4">Quick Links</h4>
+                <ul class="space-y-2">
+                    <li><a href="#about" class="hover:text-white transition duration-300">About</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Privacy Policy</a></li>
+                    <li><a href="#" class="hover:text-white transition duration-300">Contact Us</a></li>
+                </ul>
+            </div>
+
+            <div class="md:text-right">
+                <h4 class="font-semibold text-white mb-4">Follow Us</h4>
+                <div class="flex justify-center md:justify-end space-x-4">
+                    <a href="#" class="hover:text-white transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"
+                            aria-label="Twitter">
+                            <path
+                                d="M24 4.557c-.883.392-1.832.656-2.828.775 1.017-.609 1.795-1.574 2.16-2.723-.951.564-2.005.974-3.127 1.195-.89-.958-2.173-1.558-3.593-1.558-2.71 0-4.91 2.2-4.91 4.91 0 .385.044.758.127 1.115-4.085-.205-7.712-2.166-10.138-5.132-.424.729-.668 1.57-.668 2.474 0 1.706.87 3.21 2.185 4.09-.806-.026-1.565-.246-2.226-.615v.06c0 2.38 1.697 4.368 3.945 4.82-.413.112-.85.17-1.298.17-.318 0-.626-.03-.927-.086.626 1.956 2.44 3.38 4.606 3.42-.167.129-.34.25-.516.368-2.31 1.79-5.228 2.846-8.412 2.846-.546 0-1.08-.032-1.61-.093C2.864 21.056 6.36 22 10.127 22c12.15 0 18.802-10.05 18.802-18.8 0-.317-.008-.633-.02-.947.82-1.077 1.53-2.38 2.09-3.79z" />
+                        </svg>
+                    </a>
+                    <a href="#" class="hover:text-white transition duration-300">
+                        <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24"
+                            aria-label="LinkedIn">
+                            <path
+                                d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.763s.784-1.763 1.75-1.763 1.75.79 1.75 1.763-.783 1.763-1.75 1.763zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="mt-8 pt-8 border-t border-gray-700 text-center text-sm">
+            &copy; 2024 His Grace Academy. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="./Scripts/app.js"></script>
+</body>
+
+</html>
